@@ -30,10 +30,24 @@ La comparación del montaje anterior con las fuentes suministradas en los mismos
 
 Las portadas y fotogramas se extrajeron de momentos seleccionados tras revisar hojas de contacto. Las posiciones temporales se documentan en el manifiesto. El montaje de portada es una selección visual para el sitio, no una nueva película atribuida a David.
 
-En los créditos se comprobó el nombre completo de David en fotografía de Azul, guion y dirección de Comezón, y dirección de arte compartida/jefatura de producción de Doble. La usuaria confirmó el título Martés y el crédito de David en dirección y guion, así como el título exacto люθρonske々. Mujer muñeca tiene título comprobado en pantalla; las restantes denominaciones permanecen explícitamente editoriales hasta su confirmación. No se publican otros roles sin confirmar ni se inventan año, sinopsis, escuela, premios o experiencia.
+En los créditos se comprobó el nombre completo de David en fotografía de Azul, guion y dirección de Comezón, y dirección de arte compartida/jefatura de producción de Doble. La usuaria confirmó el título Martés y el crédito de David en dirección y guion, así como el título exacto люθρonske々. Mujer muñeca tiene título comprobado en pantalla. Las capturas proporcionadas el 30 de noviembre confirman también las denominaciones Azul, Comezón y Doble. Por indicación expresa de la usuaria se mantienen los créditos que ya figuraban en el sitio, aunque alguna captura utilice otra denominación del rol. Los roles antes vacíos de Mujer muñeca (sonido directo) y люθρonske々 (dirección, guion y edición) se completan con la información proporcionada. No se inventan año, sinopsis, escuela, premios o experiencia.
 
 Martés conserva el slug `tallas` y sus derivados existentes. люθρonske々 conserva el slug `pieza-audiovisual` y su asociación con el original `люθρonske々.mov`; los nombres de los archivos derivados y su contenido no cambian.
 
 La fotografía del perfil mantiene su composición y rasgos originales; únicamente se redimensionó y comprimió con herramientas fotográficas tradicionales. No se aplicó IA generativa ni reconstrucción facial.
+
+## Actualización de contenido — 30 de noviembre de 2026
+
+El inventario y los pesos agregados anteriores corresponden a las seis películas originales. Esta actualización añade una séptima obra sin modificar ninguno de sus archivos ni los montajes de apertura:
+
+| Obra | Duración medida | Completa web | Bytes |
+| --- | ---: | --- | ---: |
+| No soy yo quien digo ser cuando me lo cuento | 01:17,833 | MP4 H.264/AAC, 960×720, 24 fps, 4:3 | 20 822 065 |
+
+El derivado se exportó desde el MOV suministrado, conservando la película completa, el audio y su relación de aspecto. Usa CRF20, AAC a 192 kb/s y faststart. Se comprobó su decodificación completa. La portada procede del segundo 24,5; el preview de seis segundos comienza en el segundo 23, carece de audio y ocupa 1 203 789 bytes. Se carga únicamente mediante la interacción ya existente en las tarjetas. El reproductor completo utiliza los mismos controles, apertura bajo demanda y pantalla completa de las demás obras. Los créditos en pantalla confirman edición y dibujos de David, y dirección de Matías Vázquez de Cima. No se añade sinopsis ni experiencia personal porque no fueron proporcionadas.
+
+El retrato nuevo conserva el encuadre casi completo, con un recorte vertical mínimo para mantener la proporción visual anterior. Sus versiones WebP de 640 y 1024 px pesan 9 574 y 18 172 bytes. No se amplía la resolución de origen, no se modifica la apariencia ni se utiliza IA generativa. Los derivados del retrato anterior se conservan en el repositorio y en su historial.
+
+Las sinopsis, reflexiones y créditos de las seis películas anteriores se transcribieron de las parejas de capturas de David, con correcciones únicamente ortográficas y de puntuación. Aparecen en las fichas individuales; las tarjetas y la portada no muestran esos textos. «Sonder» queda pendiente por decisión de la usuaria y no se asocia a ninguna película existente.
 
 Límites oficiales consultados: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits y https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github . Git LFS no sirve estos medios en Pages.

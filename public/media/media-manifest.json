@@ -324,5 +324,44 @@
       "audio": true,
       "faststart": true
     }
+  },
+  {
+    "slug": "no-soy-yo-quien-digo-ser-cuando-me-lo-cuento",
+    "duration": 77.833333,
+    "width": 960,
+    "height": 720,
+    "fps": 24,
+    "poster": "images/rework/no-soy-yo-quien-digo-ser-cuando-me-lo-cuento-1280.webp",
+    "images": [
+      {
+        "path": "images/rework/no-soy-yo-quien-digo-ser-cuando-me-lo-cuento-640.webp",
+        "width": 640,
+        "bytes": 96082,
+        "sourceSecond": 24.5
+      },
+      {
+        "path": "images/rework/no-soy-yo-quien-digo-ser-cuando-me-lo-cuento-1280.webp",
+        "width": 1280,
+        "bytes": 251748,
+        "sourceSecond": 24.5
+      }
+    ],
+    "preview": "media/no-soy-yo-quien-digo-ser-cuando-me-lo-cuento-preview.mp4",
+    "full": "media/no-soy-yo-quien-digo-ser-cuando-me-lo-cuento-full.mp4",
+    "fragment": null,
+    "fileBytes": {
+      "full": 20822065,
+      "preview": 1203789
+    },
+    "derivative": {
+      "name": "no-soy-yo-quien-digo-ser-cuando-me-lo-cuento-full.mp4",
+      "bytes": 20822065,
+      "duration": 77.833333,
+      "width": 960,
+      "height": 720,
+      "fps": 24,
+      "audio": true,
+      "faststart": true
+    }
   }
 ]

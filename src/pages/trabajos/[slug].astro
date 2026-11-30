@@ -21,7 +21,10 @@ const next = projects[(index + 1) % projects.length];
     <a class="back-link" href={localPath("obra/")}>Volver al archivo</a>
     <div class="project-title-row">
       <h1
-        class:list={{ "multiscript-title": project.titleFont === "multiscript" }}
+        class:list={{
+          "multiscript-title": project.titleFont === "multiscript",
+          "long-project-title": project.title.length > 40,
+        }}
       >{project.title}</h1><span class="eyebrow"
         >{String(index + 1).padStart(2, "0")} / {
           String(projects.length).padStart(2, "0")
@@ -41,6 +44,22 @@ const next = projects[(index + 1) % projects.length];
             <h2>Sobre la obra</h2>
             <p>{project.synopsis}</p>
           </>
+        </section>
+      )
+    }
+    {
+      project.personalNotes?.length && (
+        <section class="synopsis project-notes">
+          <h2>Desde mi experiencia</h2>
+          {project.personalNotes.map((paragraph) => <p>{paragraph}</p>)}
+        </section>
+      )
+    }
+    {
+      project.credits?.length && (
+        <section class="synopsis project-credits">
+          <h2>Créditos</h2>
+          {project.credits.map((credit) => <p>{credit}</p>)}
         </section>
       )
     }
@@ -78,3 +97,18 @@ const next = projects[(index + 1) % projects.length];
     >
   </article>
 </Layout>
+
+<style>
+  .long-project-title + .eyebrow {
+    white-space: nowrap;
+  }
+  .synopsis h2 {
+    margin-bottom: 16px;
+  }
+  .project-notes p + p {
+    margin-top: 1em;
+  }
+  .project-credits p + p {
+    margin-top: 0.4em;
+  }
+</style>

@@ -25,6 +25,8 @@ export interface Project {
   year: number | null;
   duration: string | null;
   synopsis: string | null;
+  personalNotes?: string[];
+  credits?: string[];
   video: Video | null;
   preview?: string;
   gallery?: string[];
@@ -34,7 +36,7 @@ export interface Project {
 export const profile = {
   name: "David López Félix",
   biography: [
-    "David López Félix estudia cine en CENTRO. Le interesan especialmente la dirección, el sonido, la fotografía, el guion y la producción. Para él, el cine es una de las formas más honestas de transmitir emociones.",
+    "David López Félix estudia cine en CENTRO y se desempeña como sonidista, editor, director y productor. Le interesan especialmente la dirección, el sonido, la fotografía, el guion y la producción. Para él, el cine es una de las formas más honestas de transmitir emociones.",
     "Disfruta trabajar con otras personas, aprender de sus experiencias y descubrir nuevas maneras de contar historias a través de la imagen y el sonido.",
   ],
   email: "dlopezf@centro.edu.mx",
@@ -55,10 +57,15 @@ export const projects: Project[] = [
     poster: "images/rework/pieza-audiovisual-1280.webp",
     posterAlt:
       "Radiografía de un tórax superpuesta a un paisaje urbano, fotograma de люθρonske々.",
-    role: null,
+    role: "Dirección, guion y edición",
     year: null,
     duration: "00:55",
-    synopsis: null,
+    synopsis: "Todos somos carne y hueso.",
+    personalNotes: [
+      "Tantos problemas en el mundo, y a veces se nos olvida que todos somos el mismo conjunto de huesos y de órganos.",
+      "A veces para crear no necesitas la mejor producción, ni la mejor cámara, solo una idea y un medio.",
+      "люθρonske々 significa iguales en varios idiomas.",
+    ],
     video: {
       provider: "local",
       src: "media/pieza-audiovisual-full.mp4",
@@ -75,13 +82,18 @@ export const projects: Project[] = [
   {
     slug: "azul",
     title: "Azul",
-    titleConfirmed: false,
+    titleConfirmed: true,
     poster: "images/rework/azul-1280.webp",
     posterAlt: "Primer plano de un hombre ante una pared de tonos cálidos.",
     role: "Dirección de fotografía",
     year: null,
     duration: "06:38",
-    synopsis: null,
+    synopsis: "¿Qué significa el azul?",
+    personalNotes: [
+      "No tiene nada de malo en pedir ayuda y conseguir habilidades conforme a las experiencias ajenas.",
+      "Primera experiencia fotografiando un proyecto.",
+    ],
+    credits: ["Dirigido por Maximiliano López Zamora."],
     video: {
       provider: "local",
       src: "media/azul-full.mp4",
@@ -98,13 +110,22 @@ export const projects: Project[] = [
   {
     slug: "comezon",
     title: "Comezón",
-    titleConfirmed: false,
+    titleConfirmed: true,
     poster: "images/rework/comezon-1280.webp",
     posterAlt: "Un hombre sentado en una cama frente a la luz de una ventana.",
     role: "Guion y dirección",
     year: null,
     duration: "06:52",
-    synopsis: null,
+    synopsis: "Un adicto a la pornografía asiste a una cita con una mujer.",
+    personalNotes: [
+      "El proyecto del que estoy más orgulloso.",
+      "Hablé de una de las adicciones más poco tratadas, la pornografía.",
+    ],
+    credits: [
+      "Dirección de foto: Carlos Piña Sánchez.",
+      "AD: Maximiliano López Zamora.",
+      "Sonido: Carina Mejía del Ángel.",
+    ],
     video: {
       provider: "local",
       src: "media/comezon-full.mp4",
@@ -124,10 +145,16 @@ export const projects: Project[] = [
     titleConfirmed: true,
     poster: "images/rework/mujer-muneca-1280.webp",
     posterAlt: "Una mujer de vestido frente a un tocador con espejo.",
-    role: null,
+    role: "Sonido directo",
     year: null,
     duration: "05:59",
-    synopsis: null,
+    synopsis:
+      "Una mujer llega a un cuarto a intentar empezar de nuevo, cuando un fantasma de su pasado la empieza a perseguir.",
+    personalNotes: [
+      "Primera experiencia con sonido directo, encontré un gusto nuevo en el cine.",
+      "Experiencia desafiante, debido a los planos tan abiertos que tenía.",
+    ],
+    credits: ["Dirigido por Carina Mejía del Ángel."],
     video: {
       provider: "local",
       src: "media/mujer-muneca-full.mp4",
@@ -144,13 +171,20 @@ export const projects: Project[] = [
   {
     slug: "doble",
     title: "Doble",
-    titleConfirmed: false,
+    titleConfirmed: true,
     poster: "images/rework/doble-1280.webp",
     posterAlt: "Un teclista con chaqueta azul bajo las luces de un escenario.",
     role: "Codirección de arte · Jefatura de producción",
     year: null,
     duration: "30:41",
-    synopsis: null,
+    synopsis:
+      "La historia de una banda, repasando sus momentos más importantes con música acompañando.",
+    personalNotes: [
+      "La música siempre ha sido una parte gigantesca en mi vida, y hacer una especie de musical fue especial para mí.",
+      "Métodos para financiación.",
+      "Aceptar la crítica y abrazarla.",
+    ],
+    credits: ["Dirigido por Daniel López Lara."],
     video: {
       provider: "local",
       src: "media/doble/index.m3u8",
@@ -175,7 +209,13 @@ export const projects: Project[] = [
     role: "Dirección y guion",
     year: null,
     duration: "03:13",
-    synopsis: null,
+    synopsis:
+      "Dos amigos pasan su último rato juntos antes de que uno de ellos se vaya a mudar.",
+    personalNotes: [
+      "Primer proyecto que dirigí.",
+      "Confianza en mí mismo.",
+      "Este proyecto llegó en un punto de muy baja confianza en mí, y me enseñó a que con trabajo y buena comunicación puedo hacer cosas buenas.",
+    ],
     video: {
       provider: "local",
       src: "media/tallas-full.mp4",
@@ -189,6 +229,26 @@ export const projects: Project[] = [
       "images/rework/tallas-detail-2-1280.webp",
     ],
   },
+  {
+    slug: "no-soy-yo-quien-digo-ser-cuando-me-lo-cuento",
+    title: "No soy yo quien digo ser cuando me lo cuento",
+    titleConfirmed: true,
+    poster: "images/rework/no-soy-yo-quien-digo-ser-cuando-me-lo-cuento-1280.webp",
+    posterAlt: "Dibujo a color de un interior con una mesa, plantas y una televisión, fotograma de No soy yo quien digo ser cuando me lo cuento.",
+    role: "Edición y dibujos",
+    year: null,
+    duration: "01:18",
+    synopsis: null,
+    credits: ["Dirigido por Matías Vázquez de Cima."],
+    video: {
+      provider: "local",
+      src: "media/no-soy-yo-quien-digo-ser-cuando-me-lo-cuento-full.mp4",
+      kind: "full",
+      width: 960,
+      height: 720,
+    },
+    preview: "media/no-soy-yo-quien-digo-ser-cuando-me-lo-cuento-preview.mp4",
+  },
 ];
 
 // Editorial sequence chosen from the inspected imagery, independently of source order.
@@ -199,6 +259,7 @@ const editorialOrder = [
   "doble",
   "tallas",
   "pieza-audiovisual",
+  "no-soy-yo-quien-digo-ser-cuando-me-lo-cuento",
 ];
 projects.sort(
   (a, b) => editorialOrder.indexOf(a.slug) - editorialOrder.indexOf(b.slug),
