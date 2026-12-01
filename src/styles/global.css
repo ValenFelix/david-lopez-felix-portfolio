@@ -460,7 +460,7 @@ a:hover {
 }
 .project-role {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 15px;
   margin-top: 10px;
   padding-left: 36px;
 }
@@ -1122,7 +1122,7 @@ a:hover {
   }
   .project-role {
     padding-left: 24px;
-    font-size: 12px;
+    font-size: 15px;
   }
   .all-work {
     margin-top: 48px;

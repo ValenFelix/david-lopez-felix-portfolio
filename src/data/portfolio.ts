@@ -39,10 +39,11 @@ export const profile = {
     "David López Félix estudia cine en CENTRO y se desempeña como sonidista, editor, director y productor. Le interesan especialmente la dirección, el sonido, la fotografía, el guion y la producción. Para él, el cine es una de las formas más honestas de transmitir emociones.",
     "Disfruta trabajar con otras personas, aprender de sus experiencias y descubrir nuevas maneras de contar historias a través de la imagen y el sonido.",
   ],
-  email: "dlopezf@centro.edu.mx",
+  email: "davidlf1207@gmail.com",
   emailProvisional: false,
   socialLinks: [
     { label: "@david.lf12", url: "https://www.instagram.com/david.lf12/" },
+    { label: "David López Félix", url: "https://www.linkedin.com/in/david-lópez-06690331b" },
   ],
 };
 

@@ -24,7 +24,7 @@ La fotografía real conserva identidad y composición. Se redimensionó y compri
 
 ## Contacto
 
-Instagram: https://www.instagram.com/david.lf12/ . El correo oficial es `dlopezf@centro.edu.mx`. `profile.email` y `emailProvisional: false` en `src/data/portfolio.ts` activan el enlace `mailto:` en Perfil, Contacto y el pie.
+Instagram: https://www.instagram.com/david.lf12/ . El correo personal es `davidlf1207@gmail.com`. `profile.email` y `emailProvisional: false` en `src/data/portfolio.ts` activan el enlace `mailto:` en Perfil, Contacto y el pie.
 
 ## Medios
 

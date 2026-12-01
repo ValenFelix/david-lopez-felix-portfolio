@@ -33,7 +33,7 @@ const next = projects[(index + 1) % projects.length];
     </div>
     <ul class="metadata">
       {project.duration && <li>{project.duration}</li>}{
-        project.role && <li>{project.role}</li>
+        project.role && <li class="metadata-role">{project.role}</li>
       }{project.year && <li>{project.year}</li>}
     </ul>
     <FilmPlayer project={project} />
@@ -99,6 +99,9 @@ const next = projects[(index + 1) % projects.length];
 </Layout>
 
 <style>
+  .metadata-role {
+    font-size: 15px;
+  }
   .long-project-title + .eyebrow {
     white-space: nowrap;
   }
