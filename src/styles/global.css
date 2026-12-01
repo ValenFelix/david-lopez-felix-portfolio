@@ -245,6 +245,12 @@ a:hover {
   color: var(--muted);
   font-size: 11px;
 }
+.motion-settings:not(:focus-within) {
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
 .motion-settings summary {
   min-height: 32px;
   display: flex;
